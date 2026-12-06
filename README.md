@@ -6,6 +6,7 @@ Start your own local-business growth agency: free demo websites, Google Maps wor
 
 Give this repo's link to your AI assistant (Grok Bot, Claude, ChatGPT or similar) and say: "Read BOT.md in this repo and set up my agency." It will interview you, then walk you through every step in SETUP-CHECKLIST.md.
 
+- On Grok Bot? Add the ready-made bot in one tap: [Agency Launcher template](https://x.ai/bot/NVuFAF0zKg5uqFGO91PTU).
 - Best on [Grok Bot](https://grok.com/refer/bot?code=PYVFTZV2C6H5), which can run the whole bot team for you.
 - You'll need a [GoHighLevel](https://www.gohighlevel.com/pricing?fp_ref=christopher-2fdc74) account.
 
